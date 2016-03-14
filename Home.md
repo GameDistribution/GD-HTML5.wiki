@@ -24,13 +24,6 @@ Welcome to the GD-HTML5 wiki!
 	/**
 	 * Example
 	 */
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Sample HTML5 Api</title>
-</head>
-<body>
     <script>
         var settings = {
             gameId: "4f3d7d38d24b740c95da2b03dc3a2333",
@@ -66,5 +59,3 @@ Welcome to the GD-HTML5 wiki!
             console.log("Pause game");
         }
     </script>
-</body>
-</html>
