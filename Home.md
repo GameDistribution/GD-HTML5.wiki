@@ -37,6 +37,7 @@ Welcome to the GD-HTML5 wiki!
 
 	/**
 	 * Example
+         * Working example: http://www.gamedistribution.com/Games/Basketball/Basket-and-Ball.html
 	 */
     <script>
         var settings = {
