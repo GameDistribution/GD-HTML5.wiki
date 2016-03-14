@@ -19,6 +19,20 @@ Welcome to the GD-HTML5 wiki!
 	 */		
 	gdApi.customLog(Key:String);
 
+## Settings
+    var settings = {
+        gameId: "<Your Game Id, you can find it after upload a game to GameDistribution>",
+        userId: "<Your UserId>",
+        resumeGame: <Callback function for resuming your game after banner closed>,
+        pauseGame: <Callback function for pausing your game when Ads will be shown>,
+        onInit: function (data) {
+            console.log("Init:"+data);
+        },
+        onError: function (data) {
+            console.log("Error:"+data);
+        }
+    };
+
 ## Example
 
 	/**
