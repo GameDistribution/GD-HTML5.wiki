@@ -1,11 +1,5 @@
 Welcome to the GD-HTML5 wiki!
 
-### BREAKING CHANGES!
-**_On HTML5 api, preroll will no longer be active automatically after initializing the api. Instead, developers must invoke "showBanner function" to get preroll!_**
-**_Your old games will not be affected with this update. This update is valid only for your upcoming games to upload._**
-
-
-
 ## Methods
 
     /**
@@ -15,7 +9,7 @@ Welcome to the GD-HTML5 wiki!
 
 
 	/**
-	 * Shows ad, you can use it anytime after api is initialized for preroll and midroll
+	 * Shows ad, you can use it to show midroll
 	 */		
 	gdApi.showBanner(); 		
 
@@ -69,11 +63,6 @@ Welcome to the GD-HTML5 wiki!
             pauseGame: pauseGame,
             onInit: function (data) {
 		    initialized = true;
-
-                   // preroll banner can be requested a bit later
-                   setTimeout(function(){
-                       gdApi.showBanner();
-                   },2000);
             },
             onError: function (data) {
                console.log("Error:"+data);
