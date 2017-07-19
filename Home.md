@@ -40,6 +40,10 @@ Welcome to the GD-HTML5 wiki!
         }
     };
 
+
+## Important Note
+   After API integration, the game is supposed to be run for a while (approximately 15-30secs) in order to send the first visit request our servers so that we can validate your game has our api correctly. After this validation , "hasApi checkmark" on gamedistribution panel will be checked.
+
 ## Example
 	
 ```
