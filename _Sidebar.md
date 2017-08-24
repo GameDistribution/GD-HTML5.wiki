@@ -1,1 +1,6 @@
-![](http://gamedistribution.com/assets/images/pub-main-xl.png)
+***
+# **DEVELOPERS**
+***
+**Use The Source**
+
+![](http://gamedistribution.com/assets/images/dev-main-xl.png)
