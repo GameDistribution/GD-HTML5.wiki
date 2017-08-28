@@ -1,96 +1,66 @@
-Welcome to the GD-HTML5 wiki!
-
-## Methods
-
-    /**
-	 * It is used to initialize api.
-	 */		
-	initGDApi();	
-
-
-	/**
-	 * Shows ad, you can use it to show midroll
-	 */		
-	gdApi.showBanner(); 		
-
-	/**
-	 * GD Logger sends how many times 'PlayGame' is called. If you invoke 'PlayGame' many times, it increases 
-	 * 'PlayGame' counter and sends this counter value. 
-	 */		
-	gdApi.play();
-
-	/**
-	 * GD Logger sends how many times 'CustomLog' that is called related to given by _key name. If you invoke 
-	 * 'CustomLog' many times, it increases 'CustomLog' counter and sends this counter value. 
-	 * @param	key		Your custom key it should be maximum 10 chars
-	 */		
-	gdApi.customLog(Key:String);
-
 ## Settings
-    var settings = {
-        gameId: "<Your Game Id, you can find it after upload a game to GameDistribution>",
-        userId: "<Your UserId>",
-        resumeGame: <Callback function for resuming your game after banner closed>,
-        pauseGame: <Callback function for pausing your game when Ads will be shown>,
-        onInit: function (data) {
-            console.log("Init:"+data);
-        },
-        onError: function (data) {
-            console.log("Error:"+data);
-        }
-    };
+The first thing you need to do in order to get your Game set up with this script is to include it in your source and supply a settings object. This object has 4 properties that are mandatory and they'll make a lot of sense when you see it :)
 
+```javascript
+let settings = {
+    // This is the gameId you get when you've create a game on gamedistribution.com
+    gameId: "4f3d7d38d24b740c95da2b03dc3a2333",    
+
+    // Along with the gameid you'll also be supplied a userId, put it here
+    userId: "31D29405-8D37-4270-BF7C-8D99CCF0177F-s1",
+
+    // This function will be called when the ad begins and when your game should be paused. It's required that you mute your game at this point
+    pauseGame: function () {
+        game.pause(); //example
+    },
+
+    // This callback is called when the ad is finished, you can resume your game and unmute your audio
+    resumeGame: function () {
+        game.resume(): //example
+    },
+
+    // Called when the gdApi initlialized, will be deprecated soon
+    onInit: function (data) {
+        console.log("Init: ", data);
+    },
+
+    // Called when an error appears in the gdApi, will be deprecated soon
+    onError: function (data) {
+        console.log("Error: ", data);
+    }
+};
+```
+
+## Include script
+After settings up your settings object (with the correct game- and user-id) you can now include the script with the following piece of code:
+```javascript
+//Include the gdApi script
+ (function(i, s, o, g, r, a, m) {
+    i['GameDistribution'] = r;
+    i[r] = i[r] || function() {
+        (i[r].q = i[r].q || []).push(arguments)
+    };
+    i[r].l = 1 * new Date();
+    a = s.createElement(o);
+    m = s.getElementsByTagName(o)[0];
+    a.async = 1;
+    a.src = g;
+    m.parentNode.insertBefore(a, m);
+ })(window, document, 'script', 'scripts/main.min.js', 'gdApi');
+
+//Initialize the gdApi script with the previously defined settings
+gdApi(settings);
+```
+
+## Show banner ad
+Now everything should be set up for you. All you need to do now in order monetize yuor game is to call showBanner() at the appropriate time in your game. This showBanner() call should be behind a touchUp/mouseUp event in order to work correctly on mobile and adhere by the ad rules.
+
+```javascript
+nextButton.addEventListener('mouseUp', function () {
+    gdApi.showBanner();
+});
+```
 
 ## Important Note
-   After API integration, the game is supposed to be run for a while (approximately 15-30secs) in order to send the first visit request our servers so that we can validate your game has our api correctly. After this validation , "hasApi checkmark" on gamedistribution panel will be checked.
+After API integration, the game is supposed to be run for a while (approximately 15-30secs) in order to send the first visit request our servers so that we can validate your game has our api correctly. After this validation , "hasApi checkmark" on gamedistribution panel will be checked.
 
-## Example
-	
-```
-/**
-	 * Example
-         * Working example: http://www.gamedistribution.com/Games/Basketball/Basket-and-Ball.html
-	 */
-
-<script>
-      
-   var initialized = false; 
-   
-   function initGDApi(){ // invoke this function to initialize api
-	   
-	if(!initialized){ // Api will be initialized once, so preroll is shown once either
-	   
-		   var settings = {
-            gameId: "4f3d7d38d24b740c95da2b03dc3a2333",
-            userId: "31D29405-8D37-4270-BF7C-8D99CCF0177F-s1",
-            resumeGame: resumeGame,
-            pauseGame: pauseGame,
-            onInit: function (data) {
-		    initialized = true;
-            },
-            onError: function (data) {
-               console.log("Error:"+data);
-            }
-			};
-			(function(i,s,o,g,r,a,m){
-				i['GameDistribution']=r;i[r]=i[r]||function(){(i[r].q=i[r].q||[]).push(arguments)};i[r].l=1*new Date();a=s.createElement(o);m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a, m);
-			})(window, document, 'script', '//html5.api.gamedistribution.com/libs/gd/api.js', 'gdApi');
-       
-			gdApi(settings);
-
-			function resumeGame() {
-				console.log("Resume game");
-			}
-
-			function pauseGame() {
-				console.log("Pause game");
-			}  
-
-	   }
-	   
-   }
-
-   initGDApi(); // in order to initialize api
-    
-</script>
-```
