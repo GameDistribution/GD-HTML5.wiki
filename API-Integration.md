@@ -35,18 +35,10 @@ let settings = {
 After settings up your settings object (with the correct game- and user-id) you can now include the script with the following piece of code:
 ```javascript
 //Include the gdApi script
- (function(i, s, o, g, r, a, m) {
-    i['GameDistribution'] = r;
-    i[r] = i[r] || function() {
-        (i[r].q = i[r].q || []).push(arguments)
-    };
-    i[r].l = 1 * new Date();
-    a = s.createElement(o);
-    m = s.getElementsByTagName(o)[0];
-    a.async = 1;
-    a.src = g;
-    m.parentNode.insertBefore(a, m);
- })(window, document, 'script', 'scripts/main.min.js', 'gdApi');
+(function(i,s,o,g,r,a,m){
+    i['GameDistribution']=r;i[r]=i[r]||function(){(i[r].q=i[r].q||[]).push(arguments)};i[r].l=1*new Date();a=s.createElement(o);m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a, m);
+})(window, document, 'script', '//html5.api.gamedistribution.com/libs/gd/api.js', 'gdApi');
+
 
 //Initialize the gdApi script with the previously defined settings
 gdApi(settings);
