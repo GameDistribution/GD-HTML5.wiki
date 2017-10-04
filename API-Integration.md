@@ -56,3 +56,6 @@ nextButton.addEventListener('mouseUp', function () {
 ## Important Note
 After API integration, the game is supposed to be run for a while (approximately 15-30secs) in order to send the first visit request our servers so that we can validate your game has our api correctly. After this validation , "hasApi checkmark" on gamedistribution panel will be checked.
 
+### Upload the game
+When uploading the game it will be mentioned that you need to zip the root of your folder. This can be an issue on iOS. This will be fixed at some point, until then - if you can't manage, please try to zip your game using Windows or Linux.
+
