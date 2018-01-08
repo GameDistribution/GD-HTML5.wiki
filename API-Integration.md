@@ -45,7 +45,7 @@ gdApi(settings);
 ```
 
 ## Show banner ad
-Now everything should be set up for you. All you need to do now in order monetize yuor game is to call showBanner() at the appropriate time in your game. This showBanner() call should be behind a touchUp/mouseUp event in order to work correctly on mobile and adhere by the ad rules.
+Now everything should be set up for you. All you need to do now in order monetize your game is to call showBanner() at the appropriate time in your game. This showBanner() call should be behind a touchUp/mouseUp event in order to work correctly on mobile and adhere by the ad rules.
 
 ```javascript
 nextButton.addEventListener('mouseUp', function () {
