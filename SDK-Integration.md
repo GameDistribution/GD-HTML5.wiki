@@ -58,6 +58,20 @@ The `GD_OPTIONS` object allows the following properties:
 | debug | Enable debugging console. This will set a value in local storage as well, remove this value if you don't want debugging at all. You can also call it by running `gdsdk.openConsole()` within your browser console. |
 | gameId | our gameId which is unique for each one of your games; can be found at your Gamedistribution.com account. |
 | prefix | Set your own prefix in case you get id conflicts. |
+| advertisementSettings | Accepts an object of ad specific options. |
+
+Example:
+```
+window["GD_OPTIONS"] = {
+    "gameId": "49258a0e497c42b5b5d87887f24d27a6",
+    "prefix": "awesome__", // Set your own prefix in case you get id conflicts.
+    "advertisementSettings": {
+        "debug": false, // Enable IMA SDK debugging.
+        "autoplay": false, // Don't use this because of browser video autoplay restrictions.
+        "locale": "en", // Locale used in IMA SDK, this will localise the "Skip ad after x seconds" phrases.
+    },
+};
+```
 
 ## Events
 ### SDK EVENTS
