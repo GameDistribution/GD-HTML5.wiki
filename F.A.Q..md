@@ -1,4 +1,4 @@
-# SDK integration
+## SDK integration
 
 ### I don't see any ads!
 This can happen, sometimes the provider does something wrong, but most of the time - and when you are testing locally - your ads get blocked from showing. That's right, ads don't show when testing locally. 
@@ -26,7 +26,7 @@ Now you can request your game to be published by clicking the designated button 
 Payment is sent through once data is collected at the end of each month. 
 Payments have a maximum payment term of 8 weeks.
 
-# Known Issues
+## Known Issues
 
 ### I signed up as a publisher but am marked as a developer. Why does this happen?
 We are currently investigating an issue with user roles.
