@@ -1,7 +1,7 @@
 ## Note for legacy users
 Is your game still loading this URL? `html5.api.gamedistribution.com/libs/gd/api.js`, then do be aware that this is a legacy integration. However; the new SDK is backwards compatible, so no development action is required. Nonetheless make sure your game is still working properly on the Gamedistribution.com platform or upgrade your implementation to the new spec. 
 
-## Implementation
+# Implementation
 Implement the following snippet within your game or within the `<head>` section of your index.html. The `GD_OPTIONS` object is safe to obfuscate if needed. 
 
 ```javascript
@@ -28,12 +28,12 @@ window["GD_OPTIONS"] = {
 }(document, 'script', 'gamedistribution-jssdk'));
 ```
 
-### Mandatory settings:
+## Mandatory settings:
 1. Make sure to add your game hash (`gameId`), which you can retrieve from your Gamedistribution.com control panel.
 2. Invoke a method to pause AND mute your game within the `SDK_GAME_PAUSE` event. Will be called every time a video advertisement is ready to play. It is important that the game is muted, as background audio through video advertisements is forbidden.
 3. Invoke a method to resume your game within the `SDK_GAME_START` event. Will be called every time a video advertisement is done playing.
 
-### Invoke an advertisement
+## Invoke an advertisement
 Now everything should be set up for you. All you need to do now in order monetise your game is to call `gdsdk.showBanner()` at the appropriate time in your game. This showBanner() call should be behind a touchUp/mouseUp event in order to work correctly on mobile and adhere by the ad rules.
 
 ```javascript
@@ -43,17 +43,17 @@ nextButton.addEventListener('mouseUp', function () {
 ```
 A lot of developers miss out on a lot of revenue by not calling so-called mid-roll advertisements. Do know that you can call the `gdsdk.showBanner();` method as often as you want. We make sure its not possible to call too many ads after another in order to uphold a proper user experience and advertisement guidelines. 
 
-### Activate the SDK
+## Activate the SDK
 To activate your SDK integration you will need to upload your game first. Browse to your game its edit page within the control panel on Gamedistribution.com (<a href="https://gamedistribution.com/ControlPanel" target="_blank">https://gamedistribution.com/controlpanel</a>) and make sure you have uploaded your game. On this edit page you must **completely** view your new in-game pre-roll advertisement once. Doing this will activate and verify the integration. Your game will be flagged to have a valid integration of the SDK and your game can be requested for publishing. Please contact <a href="mailto:support@gamedistribution.com" target="_blank">support</a> if you're having any trouble concerning this step.
 
-## Debugging
+# Debugging
 Games, which include the SDK, can be easily debugged by calling the following from a browser developer console:
 ```
 gdsdk.openConsole();
 ```
 This will open a tiny toolbar, which allows you to call fake advertisements, making the implementation much easier and reliable. Clear your localStorage to disable debugging.
 
-## Options
+# Options
 The `GD_OPTIONS` object allows the following properties:
 
 | Property | Description |
@@ -76,8 +76,8 @@ window["GD_OPTIONS"] = {
 };
 ```
 
-## Events
-### SDK EVENTS
+# Events
+## SDK EVENTS
 The SDK events should be used to start or pause the game or handling critical errors. Unless the errors are ad related, then hook into the AD_ERROR event, however; the SDK should gracefully fail and always calls `SDK_GAME_START` on any error, so this should not be needed.
 
 | Event | Description |
@@ -88,7 +88,7 @@ The SDK events should be used to start or pause the game or handling critical er
 | SDK_GAME_START | When the game should start. |
 | SDK_GAME_PAUSE | When the game should pause. |
 
-### IMA SDK EVENTS
+## IMA SDK EVENTS
 The SDK events are custom ads for handling any thing related to the IMA SDK itself.
 
 | Event | Description |
@@ -101,7 +101,7 @@ The SDK events are custom ads for handling any thing related to the IMA SDK itse
 | AD_CANCELED | When the ad is cancelled or stopped because its done running an ad. |
 | AD_SAFETY_TIMER | When the safety timer is cleared. We run this timer to make sure the SDK and ads do not stop us from starting the game after, whenever there is a weird error. |
 
-### AD EVENTS
+## AD EVENTS
 The Gamedistribution.com SDK uses the IMA SDK for loading ads. All events of this SDK are also available to the developer.
 https://developers.google.com/interactive-media-ads/docs/sdks/html5/
 
