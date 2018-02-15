@@ -1,7 +1,7 @@
 # SDK integration
 
-### I Don't see any ads!
-This can happen, sometimes the provider does something wrong, but most of the time (and when you are testing locally) your ads get blocked from showing. That's right, ads don't show when testing locally. 
+### I don't see any ads!
+This can happen, sometimes the provider does something wrong, but most of the time - and when you are testing locally - your ads get blocked from showing. That's right, ads don't show when testing locally. 
 
 It is possible to enable a fake ad for proper testing. Simply open your game with SDK integration within a browser and open the developer tools. Now within the console type the following and hit enter. This will give you some testing capabilities. Make sure to select the correct frame to call this from if you're testing your game from an iframe.
 ```
