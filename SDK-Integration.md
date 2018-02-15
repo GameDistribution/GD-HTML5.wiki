@@ -30,7 +30,7 @@ window["GD_OPTIONS"] = {
 2. Invoke a method to pause AND mute your game within the `SDK_GAME_PAUSE` event. Will be called every time a video advertisement is ready to play. It is important that the game is muted, as background audio through video advertisements is forbidden.
 3. Invoke a method to resume your game within the `SDK_GAME_START` event. Will be called every time a video advertisement is done playing.
 
-## Invoke an advertisement
+### Invoke an advertisement
 Now everything should be set up for you. All you need to do now in order monetise your game is to call `gdsdk.showBanner()` at the appropriate time in your game. This showBanner() call should be behind a touchUp/mouseUp event in order to work correctly on mobile and adhere by the ad rules.
 
 ```javascript
@@ -40,8 +40,23 @@ nextButton.addEventListener('mouseUp', function () {
 ```
 A lot of developers miss out on a lot of revenue by not calling so-called mid-roll advertisements. Do know that you can call the `gdsdk.showBanner();` method as often as you want. We make sure its not possible to call too many ads after another in order to uphold a proper user experience and advertisement guidelines. 
 
-## Activate the SDK
+### Activate the SDK
 To activate your SDK integration you will need to upload your game first. Browse to your game its edit page within the control panel on Gamedistribution.com (<a href="https://gamedistribution.com/ControlPanel" target="_blank">https://gamedistribution.com/controlpanel</a>) and make sure you have uploaded your game. On this edit page you must **completely** view your new in-game pre-roll advertisement once. Doing this will activate and verify the integration. Your game will be flagged to have a valid integration of the SDK and your game can be requested for publishing. Please contact <a href="mailto:support@gamedistribution.com" target="_blank">support</a> if you're having any trouble concerning this step.
+
+## Debugging
+Games, which include the SDK, can be easily debugged by calling the following from a browser developer console:
+```
+gdsdk.openConsole();
+```
+This will open a tiny toolbar, which allows you to call fake advertisements, making the implementation much easier and reliable. Clear your localStorage to disable debugging.
+
+## Options
+The `GD_OPTIONS` object allows the following properties:
+| Property | Default | Description |
+| --- | --- |
+| debug | # | Enable debugging console. This will set a value in local storage as well, remove this value if you don't want debugging at all. You can also call it by running `gdsdk.openConsole()` within your browser console. |
+| gameId | "4f3d7d38d24b740c95da2b03dc3a2333" | Your gameId which is unique for each one of your games; can be found at your Gamedistribution.com account. |
+| prefix | "gdsdk__" | Set your own prefix in case you get id conflicts. |
 
 ## Events
 ### SDK EVENTS
