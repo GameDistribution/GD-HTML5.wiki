@@ -53,7 +53,7 @@ This will open a tiny toolbar, which allows you to call fake advertisements, mak
 ## Options
 The `GD_OPTIONS` object allows the following properties:
 | Property | Default | Description |
-| --- | --- |
+| --- | --- | --- |
 | debug | # | Enable debugging console. This will set a value in local storage as well, remove this value if you don't want debugging at all. You can also call it by running `gdsdk.openConsole()` within your browser console. |
 | gameId | "4f3d7d38d24b740c95da2b03dc3a2333" | Your gameId which is unique for each one of your games; can be found at your Gamedistribution.com account. |
 | prefix | "gdsdk__" | Set your own prefix in case you get id conflicts. |
