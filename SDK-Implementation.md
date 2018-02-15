@@ -1,5 +1,5 @@
 ## Implementation
-Implement the following snippet within your game or within the `<head>` section of your index.html. The GD_OPTIONS object is save to obfuscate if needed. 
+Implement the following snippet within your game or within the `<head>` section of your index.html. The `GD_OPTIONS` object is safe to obfuscate if needed. 
 
 ```javascript
 window["GD_OPTIONS"] = {
