@@ -1,4 +1,4 @@
-## Note for legacy users
+### Note for legacy users
 Is your game still loading this URL? `html5.api.gamedistribution.com/libs/gd/api.js`, then do be aware that this is a legacy integration. However; the new SDK is backwards compatible, so no development action is required. Nonetheless make sure your game is still working properly on the Gamedistribution.com platform or upgrade your implementation to the new spec. 
 
 # Implementation
@@ -46,7 +46,7 @@ A lot of developers miss out on a lot of revenue by not calling so-called mid-ro
 ## Activate the SDK
 To activate your SDK integration you will need to upload your game first. Browse to your game its edit page within the control panel on Gamedistribution.com (<a href="https://gamedistribution.com/ControlPanel" target="_blank">https://gamedistribution.com/controlpanel</a>) and make sure you have uploaded your game. On this edit page you must **completely** view your new in-game pre-roll advertisement once. Doing this will activate and verify the integration. Your game will be flagged to have a valid integration of the SDK and your game can be requested for publishing. Please contact <a href="mailto:support@gamedistribution.com" target="_blank">support</a> if you're having any trouble concerning this step.
 
-# Debugging
+## Debugging
 Games, which include the SDK, can be easily debugged by calling the following from a browser developer console:
 ```
 gdsdk.openConsole();
