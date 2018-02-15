@@ -17,7 +17,7 @@ Another way to see ads is by testing your game on a server (online). However, ad
 
 Another work around would be to adjust your [/etc/hosts](https://www.howtogeek.com/howto/27350/beginner-geek-how-to-edit-your-hosts-file/).
 
-### Why isn't my game active? It works and I uploaded it successfully. Why is my SDK tag is not marked as active?
+### Why isn't my game active? It works and I uploaded it successfully. Why is my SDK flag not marked as active?
 This can happen when the SDK is not flagged as implemented within your game. In order for us to verify a correct SDK implementation it is mandatory to completely watch a video advertisement within your uploaded game. This is only possible from the page within your Gamedistribution.com control panel where you've uploaded your game. A flag will be set for your games once an advertisement is watched or skipped.
 
 Now you can request your game to be published by clicking the designated button within your control panel. It can take up to 2 days for a game to be reviewed.
