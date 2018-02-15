@@ -1,5 +1,5 @@
 ## Note for legacy users
-Is your game still loading this URL? `html5.api.gamedistribution.com/libs/gd/api.js`, then do be aware that this is a legacy integration. However the new SDK is backwards compatible, so no development action is required. Nonetheless make sure your game is still working properly on the Gamedistribution.com platform or upgrade your implementation to the new spec. 
+Is your game still loading this URL? `html5.api.gamedistribution.com/libs/gd/api.js`, then do be aware that this is a legacy integration. However; the new SDK is backwards compatible, so no development action is required. Nonetheless make sure your game is still working properly on the Gamedistribution.com platform or upgrade your implementation to the new spec. 
 
 ## Implementation
 Implement the following snippet within your game or within the `<head>` section of your index.html. The `GD_OPTIONS` object is safe to obfuscate if needed. 
