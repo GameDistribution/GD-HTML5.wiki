@@ -10,10 +10,10 @@ window["GD_OPTIONS"] = {
     "onEvent": function(event) {
         switch (event.name) {
             case "SDK_GAME_START":
-                // ...
+                // advertisement done, resume game logic and unmute audio
                 break;
             case "SDK_GAME_PAUSE":
-                // ...
+                // pause game logic / mute audio
                 break;
         }
     },
@@ -34,7 +34,7 @@ window["GD_OPTIONS"] = {
 3. Invoke a method to resume your game within the `SDK_GAME_START` event. Will be called every time a video advertisement is done playing.
 
 ### Invoke an advertisement
-Now everything should be set up for you. All you need to do now in order monetise your game is to call `gdsdk.showBanner()` at the appropriate time in your game. This showBanner() call should be behind a touchUp/mouseUp event in order to work correctly on mobile and adhere by the ad rules.
+Now everything should be set up for you. All you need to do now in order monetise your game is to call `gdsdk.showBanner()` at the appropriate time in your game. This showBanner() call **should be behind a touchUp/mouseUp event** in order to work correctly on mobile and adhere by the ad rules.
 
 ```javascript
 nextButton.addEventListener('mouseUp', function () {
