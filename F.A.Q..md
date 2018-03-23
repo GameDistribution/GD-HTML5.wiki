@@ -23,7 +23,7 @@ This can happen when the SDK is not flagged as implemented within your game. In 
 Now you can request your game to be published by clicking the designated button within your control panel. It can take up to 2 days for a game to be reviewed.
 
 ### When do I get paid?
-Payment is sent through once data is collected at the end of each month. 
+After the minimum of 50 euro share is met, payment is sent once data is collected at the end of each month.
 Payments have a maximum payment term of 8 weeks.
 
 ## Known Issues
