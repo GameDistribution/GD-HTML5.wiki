@@ -60,7 +60,7 @@ The `GD_OPTIONS` object allows the following properties:
 
 | Property | Description |
 | --- | --- |
-| debug | Enable debugging console. This will set a value in local storage as well, remove this value if you don't want debugging at all. You can also call it by running `gdsdk.openConsole()` within your browser console. |
+| debug | Enable debugging console. This will set a value in local storage as well, remove this value if you don't want debugging at all. You can also call it by running `gdsdk.openConsole()` within your browser console. **DO NOT DEPLOY WITH THIS PROPERTY SET TO TRUE!** |
 | gameId | our gameId which is unique for each one of your games; can be found at your Gamedistribution.com account. |
 | prefix | Set your own prefix in case you get id conflicts. |
 | advertisementSettings | Accepts an object of ad specific options. |
