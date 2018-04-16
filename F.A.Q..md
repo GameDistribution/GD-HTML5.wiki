@@ -26,6 +26,9 @@ Now you can request your game to be published by clicking the designated button 
 After the minimum of 50 euro share is met, payment is sent once data is collected at the end of each month.
 Payments have a maximum payment term of 8 weeks.
 
+### Why do I see cross-promotion for other games?
+In order to maximise traffic for other developers we sometimes enable cross-promotion from your game to someone else's. Your game can be promoted as well. This is decided by our content team; based on engagement, session duration, organic game plays and more.
+
 ## Known Issues
 
 ### I signed up as a publisher but am marked as a developer. Why does this happen?
