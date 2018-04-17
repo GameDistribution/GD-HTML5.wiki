@@ -4,7 +4,7 @@ Is your game still loading this URL? `html5.api.gamedistribution.com/libs/gd/api
 ## Implementation
 Implement the following snippet within your game or within the `<head>` section of your index.html. The `GD_OPTIONS` object is safe to obfuscate if needed. 
 
-_Make sure that the SDK is loaded before your game starts or while your game is loaded for the best user experience. Not after, and especially not by clicking a button within the game, as then it will take too long for an advertisement to load; making the user wait._
+_Make sure that the SDK is loaded before your game starts or while your game is loaded for the best user experience. Not after, and especially not by clicking a button within the game, as then it will take too long for an advertisement to load; making the user wait. **Only load the SDK once!**_
 
 ```javascript
 window["GD_OPTIONS"] = {
