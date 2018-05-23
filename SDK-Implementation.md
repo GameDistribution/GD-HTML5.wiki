@@ -17,6 +17,12 @@ window["GD_OPTIONS"] = {
             case "SDK_GAME_PAUSE":
                 // pause game logic / mute audio
                 break;
+            case "SDK_GDPR_TRACKING":
+                // this event is triggered when your user doesn't want to be tracked
+                break;
+            case "SDK_GDPR_TARGETING":
+                // this event is triggered when your user doesn't want personalised targeting of ads and such
+                break;
         }
     },
 };
@@ -60,7 +66,6 @@ The `GD_OPTIONS` object allows the following properties:
 
 | Property | Description |
 | --- | --- |
-| debug | Enable debugging console. This will set a value in local storage as well, remove this value if you don't want debugging at all. You can also call it by running `gdsdk.openConsole()` within your browser console. **DO NOT DEPLOY WITH THIS PROPERTY SET TO TRUE!** |
 | gameId | our gameId which is unique for each one of your games; can be found at your Gamedistribution.com account. |
 | prefix | Set your own prefix in case you get id conflicts. |
 | advertisementSettings | Accepts an object of ad specific options. |
@@ -89,6 +94,8 @@ The SDK events should be used to start or pause the game or handling critical er
 | SDK_GAME_DATA_READY | When game data is returned. |
 | SDK_GAME_START | When the game should start. |
 | SDK_GAME_PAUSE | When the game should pause. |
+| SDK_GDPR_TRACKING | When the publishers' client has requested to not track his/ her data. Hook into this event to find out if you can record client tracking data. |
+| SDK_GDPR_TARGETING | When the publishers' client has requested to not get personalised advertisements. Hook into this event to find out if you can display personalised advertisements in case you use another ad solution. |
 
 ### IMA SDK EVENTS
 The SDK events are custom ads for handling any thing related to the IMA SDK itself.
