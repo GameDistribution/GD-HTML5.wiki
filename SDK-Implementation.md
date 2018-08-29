@@ -42,11 +42,15 @@ window["GD_OPTIONS"] = {
 3. Invoke a method to resume your game within the `SDK_GAME_START` event. Will be called every time a video advertisement is done playing.
 
 ### Invoke an advertisement
-Now everything should be set up for you. All you need to do now in order monetise your game is to call `gdsdk.showBanner()` at the appropriate time in your game. This showBanner() call **should be behind a touchUp/mouseUp event** in order to work correctly on mobile and adhere by the ad rules.
+Now everything should be set up for you. All you need to do now in order monetise your game is to call `gdsdk.showBanner()` at the appropriate time in your game. This showBanner() call **should be behind a touchUp/mouseUp event** in order to work correctly on mobile and adhere by the ad rules. 
+
+**Note**: Make sure to check if the `gdsdk` instance exists and the `showBanner` method exists as well. In case the SDK script goes offline or when adblocker stops it for whatever reason. Its just good practice when it comes to using third-party solutions.
 
 ```javascript
 nextButton.addEventListener('mouseUp', function () {
-    gdsdk.showBanner();
+    if (typeof gdsdk !== 'undefined' && gdsdk.showBanner !== 'undefined') {
+         gdsdk.showBanner();
+    }
 });
 ```
 A lot of developers miss out on a lot of revenue by not calling so-called mid-roll advertisements. Do know that you can call the `gdsdk.showBanner();` method as often as you want. We make sure its not possible to call too many ads after another in order to uphold a proper user experience and advertisement guidelines. 
