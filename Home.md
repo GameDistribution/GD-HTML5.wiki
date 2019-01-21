@@ -1,4 +1,4 @@
-![Gamedistribution.com](https://gamedistribution.com/images/logos/logo-whiteorange.svg)
+![Gamedistribution.com](https://gamedistribution.com/images/logos/logo-purpleorange.svg)
 # What is Gamedistribution.com?
 
 Gamedistribution.com is the biggest broker of high quality, cross-platform games. We connect the best game developers to the biggest publishers.
