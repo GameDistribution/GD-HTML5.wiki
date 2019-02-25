@@ -56,18 +56,22 @@ nextButton.addEventListener('mouseUp', function () {
 A lot of developers miss out on a lot of revenue by not calling so-called mid-roll advertisements. Do know that you can call the `gdsdk.showBanner();` method as often as you want. We make sure its not possible to call too many ads after another in order to uphold a proper user experience and advertisement guidelines. 
 
 ### Activate the SDK
-To activate your SDK integration you will need to upload your game first (<a href="https://developer.gamedistribution.com/" target="_blank">https://developer.gamedistribution.com/</a>) and make sure you have uploaded your game. You'll find your uploaded game URL at the bottom of the upload view within this admin. Here you'll also find a button to open your game within an iframe. Click this button. You must **completely** view your new in-game pre-roll advertisement once, from within this iframe. Doing this will activate and verify the integration. Your game will be flagged to have a valid integration of the SDK and your game can be requested for publishing. Please contact <a href="mailto:support@gamedistribution.com" target="_blank">support</a> if you're having any trouble concerning this step.
+* To activate your SDK integration you will need to upload your game first (<a href="https://developer.gamedistribution.com/" target="_blank">https://developer.gamedistribution.com/</a>) and make sure you have uploaded your game. 
+* You'll find your uploaded game URL at the bottom of the upload view within this admin. Here you'll also find a button to open your game within an iframe. Click this button. 
+* You must **completely** view your new in-game pre-roll advertisement once, from within this iframe. Doing this will activate and verify the integration. 
+* Your game will be flagged to have a valid integration of the SDK and your game can be requested for publishing. Please contact <a href="mailto:support@gamedistribution.com" target="_blank">support</a> if you're having any trouble concerning this step.
 
 
-![](https://static.gamedistribution.com/wiki/sdk/open-game-iframe.png)
+![](https://i.imgur.com/h0q1Dbv.png)
+
 Go to the upload view, and after uploading your game, open it in an iframe by clicking the indicated button.
 
 
-![](https://static.gamedistribution.com/wiki/sdk/iframe-open-showbanner.png)
+![](https://i.imgur.com/cKxuRuz.png)
 Your game will open within an iframe and a debugging bar will be displayed on top of your game. A demo VAST tag for calling a fake advertisement is already enabled, so you only have to click the "showBanner" button, in order to request an advertisement. Make sure you disable your ad blocker. This VAST tag has a 99% fill rate, so if you don't get an ad, check your console log and either resolve an reported issues within your games, or if you can't fix it; Contact our <a href="mailto:support@gamedistribution.com" target="_blank">support</a> team.
 
 
-![](https://static.gamedistribution.com/wiki/sdk/completely-watch-ad.png)
+![](https://i.imgur.com/60SCPsG.png)
 Make sure you completely watch the fake advertisement. Once the `CONTENT_RESUME_REQUESTED` event is triggered - without cancelling the advertisement - your game its SDK implementation will be approved. This can currently take up to a full day.
 
 ### Debugging
