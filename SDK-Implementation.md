@@ -1,3 +1,4 @@
+![](https://i.imgur.com/qlD17Gd.png)
 ## Note for legacy users
 Is your game still loading this URL? `html5.api.gamedistribution.com/libs/gd/api.js`, then do be aware that this is a legacy integration. However; the new SDK is backwards compatible, so no development action is required. Nonetheless make sure your game is still working properly on the Gamedistribution.com platform or upgrade your implementation to the new spec.
 
