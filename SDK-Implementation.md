@@ -70,7 +70,13 @@ Go to the upload view, and after uploading your game, open it in an iframe by cl
 
 ![](https://i.imgur.com/cKxuRuz.png)
 
-Your game will open within an iframe and a debugging bar will be displayed on top of your game. A demo VAST tag for calling a fake advertisement is already enabled, so you only have to click the "showBanner" button, in order to request an advertisement. Make sure you disable your ad blocker. This VAST tag has a 99% fill rate, so if you don't get an ad, check your console log and either resolve an reported issues within your games, or if you can't fix it; Contact our <a href="mailto:support@gamedistribution.com" target="_blank">support</a> team.
+Your game will open within an iframe and a debugging bar will be displayed on top of your game. 
+
+A demo VAST tag for calling a fake advertisement is already enabled, so you only have to click the "showBanner" button, in order to request an advertisement. 
+
+Make sure you disable your ad blocker. 
+
+This VAST tag has a 99% fill rate, so if you don't get an ad, check your console log and either resolve any reported issues within your games, or if you can't fix it, contact our <a href="mailto:support@gamedistribution.com" target="_blank">support</a> team.
 
 
 ![](https://i.imgur.com/60SCPsG.png)
@@ -135,8 +141,13 @@ The SDK events are custom ads for handling any thing related to the IMA SDK itse
 
 ### AD EVENTS
 
-The Gamedistribution.com SDK uses the IMA SDK for loading ads. All events of this SDK are also available to the developer.
-https://developers.google.com/interactive-media-ads/docs/sdks/html5/
+The Gamedistribution.com SDK uses the IMA SDK for HTML5 for loading ads. 
+
+<a href="https://developers.google.com/interactive-media-ads/docs/sdks/html5/" target="_blank"> Google IMA SDK </a>
+
+All events of this SDK are also available to the developer.
+
+
 
 | Event | Description |
 | --- | --- |
