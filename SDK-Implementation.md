@@ -1,4 +1,4 @@
-![](https://i.imgur.com/qlD17Gd.png)
+![](https://static.gamedistribution.com/wiki/qlD17Gd.png)
 ## Note for legacy users
 Is your game still loading this URL? `html5.api.gamedistribution.com/libs/gd/api.js`, then do be aware that this is a legacy integration. However; the new SDK is backwards compatible, so no development action is required. Nonetheless make sure your game is still working properly on the Gamedistribution.com platform or upgrade your implementation to the new spec.
 
@@ -63,12 +63,12 @@ A lot of developers miss out on a lot of revenue by not calling so-called mid-ro
 * Your game will be flagged to have a valid integration of the SDK and your game can be requested for publishing. Please contact <a href="mailto:support@gamedistribution.com" target="_blank">support</a> if you're having any trouble concerning this step.
 
 
-![](https://i.imgur.com/h0q1Dbv.png)
+![](https://static.gamedistribution.com/wiki/h0q1Dbv.png)
 
 Go to the upload view, and after uploading your game, open it in an iframe by clicking the indicated button.
 
 
-![](https://i.imgur.com/cKxuRuz.png)
+![](https://static.gamedistribution.com/wiki/cKxuRuz.png)
 
 Your game will open within an iframe and a debugging bar will be displayed on top of your game. 
 
@@ -79,7 +79,7 @@ Make sure you disable your ad blocker.
 This VAST tag has a 99% fill rate, so if you don't get an ad, check your console log and either resolve any reported issues within your games, or if you can't fix it, contact our <a href="mailto:support@gamedistribution.com" target="_blank">support</a> team.
 
 
-![](https://i.imgur.com/60SCPsG.png)
+![](https://static.gamedistribution.com/wiki/60SCPsG.png)
 
 Make sure you completely watch the fake advertisement. Once the `CONTENT_RESUME_REQUESTED` event is triggered - without cancelling the advertisement - your game its SDK implementation will be approved. This can currently take up to a full day.
 
