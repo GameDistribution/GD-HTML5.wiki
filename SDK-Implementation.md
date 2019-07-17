@@ -114,40 +114,29 @@ window["GD_OPTIONS"] = {
 
 ## Events
 ### SDK EVENTS
-The SDK events should be used to start or pause the game or handling critical errors. Unless the errors are ad related, then hook into the AD_ERROR event, however; the SDK should gracefully fail and always calls `SDK_GAME_START` on any error, so this should not be needed.
+The SDK events should be used by developers to start or pause their game or handling critical errors. Unless the errors are ad related, then they could hook into the AD_ERROR event, however; the SDK should gracefully fail, so this should not be needed.
 
 | Event | Description |
 | --- | --- |
 | SDK_READY | When the SDK is ready. |
 | SDK_ERROR | When the SDK has hit a critical error. |
-| SDK_GAME_DATA_READY | When game data is returned. |
 | SDK_GAME_START | When the game should start. |
 | SDK_GAME_PAUSE | When the game should pause. |
 | SDK_GDPR_TRACKING | When the publishers' client has requested to not track his/ her data. Hook into this event to find out if you can record client tracking data. |
 | SDK_GDPR_TARGETING | When the publishers' client has requested to not get personalised advertisements. Hook into this event to find out if you can display personalised advertisements in case you use another ad solution. |
+| SDK_GDPR_THIRD_PARTY | When the publishers' client has requested to not load third party services. Hook into this event to find out if you can third party services like Facebook, AddThis, and such alike. |
 
 ### IMA SDK EVENTS
 The SDK events are custom ads for handling any thing related to the IMA SDK itself.
 
 | Event | Description |
 | --- | --- |
-| AD_SDK_LOADER_READY | When the adsLoader instance is ready to create an adsManager instance |
 | AD_SDK_MANAGER_READY | When the adsManager instance is ready with ads. |
-| AD_SDK_REQUEST_ADS | When new ads are requested. |
-| AD_SDK_ERROR | When the SDK hits a critical error. |
-| AD_SDK_FINISHED | When the SDK is finished running the ad. |
-| AD_CANCELED | When the ad is cancelled or stopped because its done running an ad. |
-| AD_SAFETY_TIMER | When the safety timer is cleared. We run this timer to make sure the SDK and ads do not stop us from starting the game after, whenever there is a weird error. |
+| AD_SDK_CANCELED | When the ad is cancelled or stopped because its done running an ad. |
 
 ### AD EVENTS
-
-The Gamedistribution.com SDK uses the IMA SDK for HTML5 for loading ads. 
-
-<a href="https://developers.google.com/interactive-media-ads/docs/sdks/html5/" target="_blank"> Google IMA SDK </a>
-
-All events of this SDK are also available to the developer.
-
-
+The Gamedistribution.com SDK uses the IMA SDK for loading ads. All events of this SDK are also available to the developer.
+https://developers.google.com/interactive-media-ads/docs/sdks/html5/
 
 | Event | Description |
 | --- | --- |
@@ -176,4 +165,3 @@ All events of this SDK are also available to the developer.
 | USER_CLOSE | Fired when the ad is closed by the user. |
 | VOLUME_CHANGED | Fired when the ad volume has changed. |
 | VOLUME_MUTED | Fired when the ad volume has been muted. |
-
