@@ -43,18 +43,44 @@ window["GD_OPTIONS"] = {
 3. Invoke a method to resume your game within the `SDK_GAME_START` event. Will be called every time a video advertisement is done playing.
 
 ### Invoke an advertisement
-Now everything should be set up for you. All you need to do now in order monetise your game is to call `gdsdk.showBanner()` at the appropriate time in your game. This showBanner() call **should be behind a touchUp/mouseUp event** in order to work correctly on mobile and adhere by the ad rules. 
+Now everything should be set up for you. All you need to do now in order monetize your game is to call `gdsdk.showAd()` at the appropriate time in your game. This showAd() call **should be behind a touchUp/mouseUp event** in order to work correctly on mobile and adhere by the ad rules. 
 
-**Note**: Make sure to check if the `gdsdk` instance exists and the `showBanner` method exists as well. In case the SDK script goes offline or when adblocker stops it for whatever reason. Its just good practice when it comes to using third-party solutions.
+**Note**: Make sure to check if the `gdsdk` instance exists and the `showAd` method exists as well. In case the SDK script goes offline or when adblocker stops it for whatever reason. Its just good practice when it comes to using third-party solutions.
 
 ```javascript
 nextButton.addEventListener('mouseUp', function () {
-    if (typeof gdsdk !== 'undefined' && gdsdk.showBanner !== 'undefined') {
-         gdsdk.showBanner();
+    if (typeof gdsdk !== 'undefined' && gdsdk.showAd !== 'undefined') {
+         gdsdk.showAd();
     }
 });
 ```
-A lot of developers miss out on a lot of revenue by not calling so-called mid-roll advertisements. Do know that you can call the `gdsdk.showBanner();` method as often as you want. We make sure its not possible to call too many ads after another in order to uphold a proper user experience and advertisement guidelines. 
+A lot of developers miss out on a lot of revenue by not calling so-called mid-roll advertisements. Do know that you can call the `gdsdk.showAd();` method as often as you want. We make sure its not possible to call too many ads after another in order to uphold a proper user experience and advertisement guidelines. 
+
+**`gdsdk.showBanner()` is DEPRECATED. It is still usable though. But for more features we recommend you to use new `gdsdk.showAd()` method.**
+
+### Rewarded Ads
+Users can watch an in-game video and receive rewards (like in-game currency, premium content, extra lives and credits, etc) in return. For detailed explanations: [Rewarded Ads are here!](https://blog.gamedistribution.com/rewarded-ads-are-here/)
+
+Recommended way of using rewarded ads is preloading the ad first and show it when your user wants to get a reward. `showAd('rewarded')` method preload ad if exists. Otherwise, it will request a new one and show it as soon as it gathers one.
+
+```javascript
+if (gdsdk !== 'undefined' && gdsdk.preloadAd !== 'undefined') {
+  gdsdk
+    .preloadAd('rewarded')
+    .then(response => {
+      // A rewarded ad can be shown to user when he/she clicked it.
+    })
+    .error(error => {
+      // Any Rewarded ad is not available to user.
+    });
+}
+
+showRewardedAdButton.addEventListener("click", () => {
+  if (gdsdk !== 'undefined' && gdsdk.showAd !== 'undefined') {
+    gdsdk.showAd('rewarded');
+  }
+});
+```
 
 ### Activate the SDK
 * To activate your SDK integration you will need to upload your game first (<a href="https://developer.gamedistribution.com/" target="_blank">https://developer.gamedistribution.com/</a>) and make sure you have uploaded your game. 
@@ -107,7 +133,7 @@ window["GD_OPTIONS"] = {
     "advertisementSettings": {
         "debug": false, // Enable IMA SDK debugging.
         "autoplay": false, // Don't use this because of browser video autoplay restrictions.
-        "locale": "en", // Locale used in IMA SDK, this will localise the "Skip ad after x seconds" phrases.
+        "locale": "en", // Locale used in IMA SDK, this will localize the "Skip ad after x seconds" phrases.
     },
 };
 ```
@@ -123,7 +149,7 @@ The SDK events should be used by developers to start or pause their game or hand
 | SDK_GAME_START | When the game should start. |
 | SDK_GAME_PAUSE | When the game should pause. |
 | SDK_GDPR_TRACKING | When the publishers' client has requested to not track his/ her data. Hook into this event to find out if you can record client tracking data. |
-| SDK_GDPR_TARGETING | When the publishers' client has requested to not get personalised advertisements. Hook into this event to find out if you can display personalised advertisements in case you use another ad solution. |
+| SDK_GDPR_TARGETING | When the publishers' client has requested to not get personalized advertisements. Hook into this event to find out if you can display personalized advertisements in case you use another ad solution. |
 | SDK_GDPR_THIRD_PARTY | When the publishers' client has requested to not load third party services. Hook into this event to find out if you can third party services like Facebook, AddThis, and such alike. |
 
 ### IMA SDK EVENTS
@@ -132,7 +158,7 @@ The SDK events are custom ads for handling any thing related to the IMA SDK itse
 | Event | Description |
 | --- | --- |
 | AD_SDK_MANAGER_READY | When the adsManager instance is ready with ads. |
-| AD_SDK_CANCELED | When the ad is cancelled or stopped because its done running an ad. |
+| AD_SDK_CANCELED | When the ad is cancelled or stopped because it's done running an ad. |
 
 ### AD EVENTS
 The Gamedistribution.com SDK uses the IMA SDK for loading ads. All events of this SDK are also available to the developer.
