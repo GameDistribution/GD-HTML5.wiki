@@ -82,6 +82,11 @@ showRewardedAdButton.addEventListener("click", () => {
 });
 ```
 
+**IMPORTANT:** 
+DO NOT FORGET TO CHECK REWARDED ADS FLAG on https://developer.gamedistribution.com for your game. Otherwise, your game is unable to request rewarded ads.
+
+<img src="https://static.gamedistribution.com/wiki/rewarded-ads-flag.png" width="70%">
+
 
 ## Best Practice for Rewarded Ads
 
