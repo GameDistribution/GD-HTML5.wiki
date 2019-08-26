@@ -70,7 +70,7 @@ if (gdsdk !== 'undefined' && gdsdk.preloadAd !== 'undefined') {
     .then(response => {
       // A rewarded ad can be shown to user when he/she clicked it.
     })
-    .error(error => {
+    .catch(error => {
       // Any Rewarded ad is not available to user.
     });
 }
