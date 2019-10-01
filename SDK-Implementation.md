@@ -44,7 +44,7 @@ window["GD_OPTIONS"] = {
 
 ### Invoke an advertisement
 
-Correct ad-placement is key for a higher revenue potential of your game. Before you submit, make sure that your game includes a pre-roll and mid-rolls:
+Correct ad-placement is key for a higher revenue potential of your game. Before you submit, make sure that your game includes a **pre-roll** and **mid-rolls**:
 
 #### - Pre-roll: an ad shown before the user starts playing the game.
 What you basically want to do is display the pre-roll as fast as possible to the user, so they don’t have the time to change their minds and close the game. 
