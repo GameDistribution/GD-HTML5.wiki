@@ -43,7 +43,25 @@ window["GD_OPTIONS"] = {
 3. Invoke a method to resume your game within the `SDK_GAME_START` event. Will be called every time a video advertisement is done playing.
 
 ### Invoke an advertisement
-Now everything should be set up for you. All you need to do now in order monetize your game is to call `gdsdk.showAd()` at the appropriate time in your game. This showAd() call **should be behind a touchUp/mouseUp event** in order to work correctly on mobile and adhere by the ad rules. 
+
+Correct ad-placement is key for a higher revenue potential of your game. Before you submit, make sure that your game includes a pre-roll and mid-rolls:
+
+Pre-roll: an ad shown before the user starts playing the game. 
+What you basically want to do is display the pre-roll as fast as possible to the user, so they don’t have the time to change their minds and close the game. 
+Best practice: placing the pre-roll on buttons in the loading/splash screen (Start, Play, Continue).
+Mid-roll: an ad shown in between game sessions. 
+Ideally placed on all non-gameplay buttons, to spread the chance that users will see ads.
+Best practice: placing the mid-rolls on each button in the Game Over/Win screen (Replay, Next, Menu).
+
+To get the most out of your game revenue and to maintain a user friendly experience, we ask you to keep these requirements in mind when deciding on the placement of the ads: 
+Ads only display upon user input, e.g. when clicking a button
+Ads display outside of the gameplay only, to not disrupt the game experience
+Game audio is muted when the ad is displayed
+The game pauses when the ad is displayed
+
+Don’t worry about spamming users with ads by placing ad-calls on too many buttons: we regulate the ad-interval through the SDK, so users will only see an ad when the set time-frame has passed. 
+
+Now, everything should be set up for you. All you need to do now in order monetize your game is to call `gdsdk.showAd()` at the appropriate time in your game. This showAd() call **should be behind a touchUp/mouseUp event** in order to work correctly on mobile and adhere by the ad rules. 
 
 **Note**: Make sure to check if the `gdsdk` instance exists and the `showAd` method exists as well. In case the SDK script goes offline or when adblocker stops it for whatever reason. Its just good practice when it comes to using third-party solutions.
 
