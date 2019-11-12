@@ -1,4 +1,4 @@
-To be able to use rewarded ads feature of SDK, firstly, SDK Integration is supposed to be handled. Follow the instructions in [here](https://github.com/GameDistribution/GD-HTML5/wiki/SDK-Implementation/).
+To be able to use **rewarded ads** feature of SDK, firstly, SDK Integration is supposed to be handled. Follow the instructions in [here](https://github.com/GameDistribution/GD-HTML5/wiki/SDK-Implementation/).
 
 
 ### Rewarded Ads
