@@ -82,7 +82,7 @@ Users can watch an in-game video and receive rewards (like in-game currency, pre
 
 For instructions how to use, have a look at [the page](https://github.com/GameDistribution/GD-HTML5/wiki/Rewarded-Ads).
 
-### Display Ads
+### Display Ads 
 A display(banner) ad is a particular kind of online advertising resource that often shows up at the top or side of a webpage. It is an HTML construct that displays a given advertisement and, when clicked, takes the user to the advertiser's site.
 
 For instructions how to use, have a look at [the page](https://github.com/GameDistribution/GD-HTML5/wiki/Display-Ads).
