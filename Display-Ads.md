@@ -19,7 +19,7 @@ The display ad sizes SDK supports are:
 ```javascript
  window.gdsdk
            .showAd(AdType.Display, { containerId: "CONTAINER_ID_TO_PUT_AD_IN"})
-               .then(() => console.info('showAd(AdType.Display) resolved.'))
+               .then(() => console.info('showAd(window.gdsdk.AdType.Display) resolved.'))
                .catch(error => console.info(error));
 ```
 
