@@ -8,6 +8,9 @@ The display ad sizes SDK supports are:
 * 300x250
 * 970x250
 * 728x90
+* 120x600
+* 160x600
+
 
 
 ### Usage
