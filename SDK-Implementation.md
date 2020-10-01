@@ -113,7 +113,7 @@ This VAST tag has a 99% fill rate, so if you don't get an ad, check your console
 
 ![](https://static.gamedistribution.com/wiki/60SCPsG.png)
 
-Make sure you completely watch the fake advertisement. Once the `CONTENT_RESUME_REQUESTED` event is triggered - without cancelling the advertisement - your game its SDK implementation will be approved. This can currently take up to a full day.
+Make sure you completely watch the fake advertisement. Once the `CONTENT_RESUME_REQUESTED` event is triggered - without cancelling the advertisement - your game its SDK implementation will be approved. This can currently take up to a two weeks.
 
 ### Debugging
 Games, which include the SDK, can be easily debugged by calling the following from a browser developer console:
