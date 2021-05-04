@@ -20,7 +20,13 @@ if (gdsdk !== 'undefined' && gdsdk.preloadAd !== 'undefined') {
 
 showRewardedAdButton.addEventListener("click", () => {
   if (gdsdk !== 'undefined' && gdsdk.showAd !== 'undefined') {
-    gdsdk.showAd('rewarded');
+    gdsdk.showAd('rewarded')
+    .then(response => {
+      // You can give reward here.
+    })
+    .catch(error => {
+      // An error catched. Please don't give reward here.
+    });
   }
 });
 ```
