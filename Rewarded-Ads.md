@@ -22,7 +22,7 @@ showRewardedAdButton.addEventListener("click", () => {
   if (gdsdk !== 'undefined' && gdsdk.showAd !== 'undefined') {
     gdsdk.showAd('rewarded')
     .then(response => {
-      // You can give reward here.
+      // Reward the player here.
     })
     .catch(error => {
       // An error catched. Please don't give reward here.
