@@ -2,7 +2,7 @@ To be able to use **rewarded ads** feature of SDK, firstly, SDK Integration is s
 
 
 ### Rewarded Ads
-Users can watch an in-game video and receive rewards (like in-game currency, premium content, extra lives and credits, etc) in return. For detailed explanations: [Rewarded Ads are here!](https://blog.gamedistribution.com/rewarded-ads-are-here/)
+Users can watch an in-game video and receive rewards (like in-game currency, premium content, extra lives and credits, etc) in return. For detailed explanations: [Rewarded Ads are here!](http://static.gamedistribution.com/rewarded-ads-are-here/)
 
 Recommended way of using rewarded ads is preloading the ad first and show it when your user wants to get a reward. `showAd('rewarded')` method preload ad if exists. Otherwise, it will request a new one and show it as soon as it gathers one.
 
