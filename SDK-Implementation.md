@@ -78,7 +78,7 @@ A lot of developers miss out on a lot of revenue by not calling so-called mid-ro
 **`gdsdk.showBanner()` is DEPRECATED. It is still usable though. But for more features we recommend you to use new `gdsdk.showAd()` method.**
 
 ### Rewarded Ads
-Users can watch an in-game video and receive rewards (like in-game currency, premium content, extra lives and credits, etc) in return. For detailed explanations: [Rewarded Ads are here!](https://blog.gamedistribution.com/rewarded-ads-are-here/)
+Users can watch an in-game video and receive rewards (like in-game currency, premium content, extra lives and credits, etc) in return. For detailed explanations: [Rewarded Ads are here!](http://static.gamedistribution.com/rewarded-ads-are-here/)
 
 For instructions how to use, have a look at [the page](https://github.com/GameDistribution/GD-HTML5/wiki/Rewarded-Ads).
 
