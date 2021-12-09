@@ -22,7 +22,7 @@ showRewardedAdButton.addEventListener("click", () => {
   if (gdsdk !== 'undefined' && gdsdk.showAd !== 'undefined') {
     gdsdk.showAd('rewarded')
     .then(response => {
-      // Reward the player here.
+      // Ad process done. You can track "SDK_REWARDED_WATCH_COMPLETE" event if that event triggered, that means the user watched the advertisement completely, you can give reward there.
     })
     .catch(error => {
       // An error catched. Please don't give reward here.
