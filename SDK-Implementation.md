@@ -24,6 +24,9 @@ window["GD_OPTIONS"] = {
             case "SDK_GDPR_TARGETING":
                 // this event is triggered when your user doesn't want personalised targeting of ads and such
                 break;
+            case "SDK_REWARDED_WATCH_COMPLETE":
+                // this event is triggered when your user completely watched rewarded ad
+                break;
         }
     },
 };
