@@ -1,4 +1,4 @@
-![Gamedistribution.com](https://gamedistribution.com/images/logos/logo-purpleorange.svg)
+![Gamedistribution.com](https://gamedistribution.com/images/logos/new-logo.svg)
 # Welcome to the GD SDK Wiki Pages!
 
 
